@@ -1,0 +1,6 @@
+[workspace]
+members = ["programs"]
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"

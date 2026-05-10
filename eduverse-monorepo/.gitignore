@@ -1,0 +1,14 @@
+# Environment
+.env
+
+# Node
+node_modules/
+dist/
+
+# Rust / Anchor
+target/
+
+# Python
+__pycache__/
+*.pyc
+venv/
